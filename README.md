@@ -30,11 +30,7 @@
 <!--START_SECTION:waka-->
 
 ```txt
-PHP          2 hrs 20 mins         ██████████████████▒░░░░░░   72.72 %
-Python       21 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   10.87 %
-Go           16 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   08.33 %
-Other        10 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.52 %
-TypeScript   4 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.55 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
